@@ -1,0 +1,23 @@
+# Dependencies
+node_modules/
+
+# Environment files (contain secrets, never commit these)
+.env
+.env.local
+.env.*.local
+
+# Build output
+.next/
+dist/
+build/
+out/
+
+# Uploaded images (stored on the server, not in Git)
+backend/uploads/*
+!backend/uploads/.gitkeep
+
+# Logs and system files
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
